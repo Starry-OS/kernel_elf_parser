@@ -1,8 +1,8 @@
 [package]
 name = "kernel-elf-parser"
-version = "0.3.3"
+version = "0.3.4"
 edition = "2024"
-authors = ["Youjie Zheng <zyj578335934@gmail.com>"]
+authors = ["Youjie Zheng <zyj578335934@gmail.com>", "Yu Chen <yuchen@tsinghua.edu.cn>"]
 license = "GPL-3.0-or-later OR Apache-2.0 OR MulanPSL-2.0"
 documentation = "https://docs.rs/kernel-elf-parser"
 repository = "https://github.com/Starry-OS/kernel-elf-parser"
